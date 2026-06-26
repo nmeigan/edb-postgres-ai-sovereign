@@ -1,0 +1,21 @@
+# Never publish prompts, scripts, or session files
+scripts/
+prompts/
+*.py
+*.env
+*.txt
+*.docx
+*.pdf
+*.mp4
+*.wav
+*.png
+edb-event-transcript.txt
+*_post_archive.txt
+*_first_comment.txt
+linkedin_post_copyable.html
+cover_visual.html
+
+# Only publish the docs and README
+!README.md
+!docs/
+!docs/*.md
